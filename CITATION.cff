@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If this project helped your research, please cite it as below."
+title: "GX Titanium 2122A Owner Recovery"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Suryabhan"
+    alias: "sbsingh23"
+repository-code: "https://github.com/sbsingh23/gx-titanium-t2122a-owner-recovery"
+license: MIT
+version: 1.0.0
+date-released: 2026-07-31

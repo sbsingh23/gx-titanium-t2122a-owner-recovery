@@ -1,0 +1,59 @@
+name: Redacted bug report
+description: Report a script or documentation problem without private device data.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach a romfile, firmware, flash dump, credential or unredacted screenshot.
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Authorization and privacy
+      options:
+        - label: I own the device or have explicit authorization to administer it.
+          required: true
+        - label: I have not attached or pasted a live romfile, firmware, credential, MAC address, serial number or subscriber identifier.
+          required: true
+        - label: I have read SUPPORT.md and the troubleshooting guide.
+          required: true
+  - type: input
+    id: model
+    attributes:
+      label: Printed hardware model
+      placeholder: GX Titanium 2122A
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version shown by the UI
+      description: Do not attach the firmware file.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command with private paths and usernames replaced
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Exact error text
+      description: Remove private paths and identifiers first.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: tests
+    attributes:
+      label: Do the bundled tests pass?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+
